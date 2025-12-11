@@ -1,0 +1,165 @@
+
+/* =======================
+   VARIABLES
+======================= */
+:root {
+    --color-primario: #00c3ff;
+    --color-oscuro: #141414;
+    --color-fondo: #f8f9fa;
+    --color-blanco: #ffffff;
+    --sombras: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =======================
+   ESTILOS GENERALES
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background: var(--color-fondo);
+    color: #222;
+    scroll-behavior: smooth;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    background: var(--color-oscuro);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: white;
+}
+
+/* =======================
+   HERO
+======================= */
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(to bottom, #ffffff, #e9faff);
+}
+
+.hero-content {
+    max-width: 600px;
+    margin: auto;
+}
+
+.perfil {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--color-primario);
+    box-shadow: var(--sombras);
+    margin-bottom: 15px;
+}
+
+.hero h2 span {
+    color: var(--color-primario);
+}
+
+.hero-btn {
+    margin-top: 15px;
+}
+
+/* =======================
+   SECCIONES
+======================= */
+.seccion {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.titulo {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.descripcion {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* =======================
+   TARJETAS DE PROYECTOS
+======================= */
+.proyectos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: var(--color-blanco);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: var(--sombras);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.20);
+}
+
+/* =======================
+   BOTONES
+======================= */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--color-primario);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #008bb3;
+}
+
+/* =======================
+   FOOTER
+======================= */
+.footer {
+    background: var(--color-oscuro);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
